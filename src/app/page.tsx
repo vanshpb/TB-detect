@@ -43,7 +43,7 @@ export default function Dashboard() {
           <button className="py-2 px-3 rounded-lg bg-blue-600 hover:bg-blue-700" onClick={() => router.push("/dashboard")}>
             Dashboard
           </button>
-          <button className="py-2 px-3 hover:bg-gray-700 rounded-lg" onClick={() => router.push("/appointment")}>
+          <button className="py-2 px-3 hover:bg-gray-700 rounded-lg" >
             Appointment
           </button>
           <button
